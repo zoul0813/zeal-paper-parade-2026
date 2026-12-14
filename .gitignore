@@ -1,0 +1,9 @@
+/build/
+/dist/
+/release/
+/bin/
+/debug/
+/.capture/
+__pycache__/
+.DS_Store
+
